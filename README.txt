@@ -1,0 +1,1 @@
+Full project code provided in ChatGPT response. Copy remaining files as needed.
